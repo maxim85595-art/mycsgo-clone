@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: mycsgo-clone
+    env: node
+    rootDir: server
+    buildCommand: |
+      npm install
+      cd ../client && npm install && npm run build
+      cd ../server
+    startCommand: npm start
+    plan: free
+    autoDeploy: true

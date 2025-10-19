@@ -1,0 +1,7 @@
+body { margin:0; font-family: Inter, system-ui, Arial; background: linear-gradient(180deg,#0b0b0b,#121212); color:#fff; }
+.topbar { padding:16px 24px; border-bottom: 1px solid rgba(255,255,255,0.03); }
+.content { padding: 24px; display:flex; gap:24px; align-items:flex-start; justify-content:center; }
+.case-card { background: rgba(255,255,255,0.03); padding:16px; border-radius:10px; width:260px; box-shadow: 0 6px 18px rgba(0,0,0,0.6); }
+.case-price { margin-top:8px; font-weight:bold; }
+.open-btn { margin-top:12px; width:100%; padding:10px; border-radius:8px; border:none; cursor:pointer; font-weight:600; background: linear-gradient(90deg,#ff7a00,#ffd166); color:#000; }
+.spinner-section { flex:1; display:flex; align-items:center; justify-content:center; }
